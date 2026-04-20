@@ -1,0 +1,416 @@
+fileFormatVersion: 2
+guid: 0e3e9a5931ef6ac4aaf6196319d4f967
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4648476540951234356
+    second: spermwhaleIdle-Sheet_0
+  - first:
+      213: -2599614794527734726
+    second: spermwhaleIdle-Sheet_1
+  - first:
+      213: 1834536215581479238
+    second: spermwhaleIdle-Sheet_2
+  - first:
+      213: -5221467438213367761
+    second: spermwhaleIdle-Sheet_3
+  - first:
+      213: -3107326510954710949
+    second: spermwhaleIdle-Sheet_4
+  - first:
+      213: -9016899553807950584
+    second: spermwhaleIdle-Sheet_5
+  - first:
+      213: 3572814202282061749
+    second: spermwhaleIdle-Sheet_6
+  - first:
+      213: -1662347408276453701
+    second: spermwhaleIdle-Sheet_7
+  - first:
+      213: -1431080585343020889
+    second: spermwhaleIdle-Sheet_8
+  - first:
+      213: 8760718638912650578
+    second: spermwhaleIdle-Sheet_9
+  - first:
+      213: 4073891813688248528
+    second: spermwhaleIdle-Sheet_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 256
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 0
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: spermwhaleIdle-Sheet_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 61
+        width: 308
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 437822a09c4b28040800000000000000
+      internalID: 4648476540951234356
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spermwhaleIdle-Sheet_1
+      rect:
+        serializedVersion: 2
+        x: 319
+        y: 61
+        width: 312
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a3403532e105cebd0800000000000000
+      internalID: -2599614794527734726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spermwhaleIdle-Sheet_2
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 61
+        width: 312
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 641d251e7f4957910800000000000000
+      internalID: 1834536215581479238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spermwhaleIdle-Sheet_3
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 61
+        width: 312
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f28f50b870f9987b0800000000000000
+      internalID: -5221467438213367761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spermwhaleIdle-Sheet_4
+      rect:
+        serializedVersion: 2
+        x: 1279
+        y: 61
+        width: 312
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b58f369600f80e4d0800000000000000
+      internalID: -3107326510954710949
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spermwhaleIdle-Sheet_5
+      rect:
+        serializedVersion: 2
+        x: 1599
+        y: 61
+        width: 312
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80d16ef11a98dd280800000000000000
+      internalID: -9016899553807950584
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spermwhaleIdle-Sheet_6
+      rect:
+        serializedVersion: 2
+        x: 1923
+        y: 61
+        width: 308
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5bf2e7f569f259130800000000000000
+      internalID: 3572814202282061749
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spermwhaleIdle-Sheet_7
+      rect:
+        serializedVersion: 2
+        x: 2245
+        y: 60
+        width: 306
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb60464f6d72ee8e0800000000000000
+      internalID: -1662347408276453701
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spermwhaleIdle-Sheet_8
+      rect:
+        serializedVersion: 2
+        x: 2565
+        y: 59
+        width: 306
+        height: 92
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a0dba13ac7c32ce0800000000000000
+      internalID: -1431080585343020889
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spermwhaleIdle-Sheet_9
+      rect:
+        serializedVersion: 2
+        x: 2885
+        y: 60
+        width: 306
+        height: 91
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25d38819f23549970800000000000000
+      internalID: 8760718638912650578
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: spermwhaleIdle-Sheet_10
+      rect:
+        serializedVersion: 2
+        x: 3203
+        y: 61
+        width: 308
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0d88248250f598830800000000000000
+      internalID: 4073891813688248528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      spermwhaleIdle-Sheet_0: 4648476540951234356
+      spermwhaleIdle-Sheet_1: -2599614794527734726
+      spermwhaleIdle-Sheet_10: 4073891813688248528
+      spermwhaleIdle-Sheet_2: 1834536215581479238
+      spermwhaleIdle-Sheet_3: -5221467438213367761
+      spermwhaleIdle-Sheet_4: -3107326510954710949
+      spermwhaleIdle-Sheet_5: -9016899553807950584
+      spermwhaleIdle-Sheet_6: 3572814202282061749
+      spermwhaleIdle-Sheet_7: -1662347408276453701
+      spermwhaleIdle-Sheet_8: -1431080585343020889
+      spermwhaleIdle-Sheet_9: 8760718638912650578
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
